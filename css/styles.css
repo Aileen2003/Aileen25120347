@@ -1,0 +1,60 @@
+:root{
+  --pink: #ff4fa3;
+  --pink-dark: #e93c90;
+  --soft: #faf7f9;
+}
+
+.tracking{ letter-spacing: .5px; }
+
+.brand-dot{
+  display:inline-block;
+  width:10px; height:10px;
+  border-radius:999px;
+  background: var(--pink);
+  margin-right:8px;
+  position:relative; top:-1px;
+}
+
+.text-pink{ color: var(--pink) !important; }
+
+.btn-pink{
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #fff;
+}
+.btn-pink:hover{
+  background: var(--pink-dark);
+  border-color: var(--pink-dark);
+  color:#fff;
+}
+
+.bg-soft{ background: var(--soft); }
+
+.hero{
+  background: linear-gradient(180deg, #ffffff 0%, var(--soft) 100%);
+}
+
+.object-fit-cover{ object-fit: cover; }
+
+/* Cards de productos */
+.product-card{
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.product-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 .5rem 1.25rem rgba(0,0,0,.08);
+}
+
+.pill{
+  font-size: 12px;
+  border: 1px solid rgba(0,0,0,.12);
+  border-radius: 999px;
+  padding: 4px 10px;
+  display:inline-block;
+}
+
+.pill-pink{
+  border-color: rgba(255,79,163,.35);
+  color: var(--pink-dark);
+  background: rgba(255,79,163,.08);
+}
